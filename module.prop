@@ -1,0 +1,6 @@
+id=nitro8-suspend-fix
+name=MT6739 Deep Suspend Fix
+version=v1.0
+versionCode=1
+author=starsmc
+description=Fixes random screen-off poweroffs on MT6739 devices by switching from deep to s2idle suspend and fixing system_suspend SELinux denials
