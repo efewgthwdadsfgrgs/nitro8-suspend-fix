@@ -1,5 +1,0 @@
-permissive system_suspend
-allow system_suspend sysfs_batteryinfo dir read
-allow system_suspend sysfs dir read
-allow system_suspend sysfs_usb_nonplat dir read
-allow system_suspend sysfs_rtc dir read
